@@ -1,0 +1,38 @@
+{
+  "name": "@johshej/keyboard-shortcuts",
+  "version": "0.1.0",
+  "description": "Framework-agnostic keyboard shortcut engine with sequence prefixes (g+letter), '?' help overlay, arrow-key list selection, and per-view handlers. Originally extracted from the Sheet app.",
+  "type": "module",
+  "main": "dist/shortcuts.cjs.js",
+  "module": "src/shortcuts.js",
+  "browser": "dist/shortcuts.iife.js",
+  "exports": {
+    ".": {
+      "import": "./src/shortcuts.js",
+      "require": "./dist/shortcuts.cjs.js",
+      "browser": "./dist/shortcuts.iife.js",
+      "default": "./src/shortcuts.js"
+    }
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [
+    "keyboard",
+    "shortcuts",
+    "hotkeys",
+    "a11y",
+    "laravel",
+    "vanilla-js"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johshej/laravel-app-keyboard-shortcuts.git"
+  }
+}
